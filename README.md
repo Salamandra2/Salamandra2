@@ -58,6 +58,6 @@ I am a Third-year Computer Science student at **Jiangxi University of Engineerin
 ### 📫 Vamos nos conectar!
 
 <p align="left">
-<a href="[COLOQUE_AQUI_O_LINK_DO_SEU_LINKEDIN]" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="LinkedIn" height="30" width="40" /></a>
+<a href="[https://www.linkedin.com/in/breneslavio-emilio-83a831264/]" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="LinkedIn" height="30" width="40" /></a>
 <a href="mailto:[breneslavio1@gmail.com]" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/gmail.svg" alt="Email" height="30" width="40" /></a>
 </p>
